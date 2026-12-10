@@ -8,7 +8,6 @@
 
 A shift-handover safety system for process plants. Operators say what they saw; deterministic rules check it against the plant; Gemini agents read, explain and brief; people accept.
 
-**Team ETERNAUTS · Google Cloud AI Builder Cup 2026**
 
 [**Try the app**](https://baton-app-vapgvudrgq-as.a.run.app) · [Control Room dashboard](https://baton-api-545013329202.asia-southeast1.run.app/dashboard) · [Architecture and agents](backend/AGENTS.md)
 
@@ -178,4 +177,3 @@ Full list: [backend/AGENTS.md, section 9](backend/AGENTS.md).
 
 ---
 
-<div align="center"><sub>Built by Team ETERNAUTS for the Google Cloud AI Builder Cup 2026.</sub></div>
